@@ -452,6 +452,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 没有对应资源时，应把相关交付物标为暂停，而不是用生成图补“可能存在”的细节。补齐后按[参考图补拍与暂停清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/03-scene-fusion.md)组织素材；限定区域编辑可参考 [GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5)，结果仍需与实物和批准文件逐项核对。
 
+**主图与附图的渠道依据**：向 Google Merchant Center 提交商家自组套装时，参考其[主图属性文档](https://support.google.com/merchants/answer/6324350?hl=en)和[附图属性的相机套装示例](https://support.google.com/merchants/answer/6324370?hl=en)。示例的主图展示整个套装，附图可单独展示相机机身。用这对资源核对渠道上的图像角色；商品实际随附什么，仍以该 SKU 的装箱清单为准。
+
 ### 区分服装自然形变与版型错误需要哪些资源？
 
 平铺、人台和模特上身图不能只靠外轮廓是否一致来验收。资源包应同时保留稳定服装地标、当前穿法与姿势、以及实际修改记录，才能区分受力褶皱和真实商品错误。
