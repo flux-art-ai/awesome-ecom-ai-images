@@ -347,6 +347,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 如果要保持系列构图，可把 [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2)作为一致性编辑入口之一；它不负责判断商品是否已经换包装。旧文件可作为历史证据保留，但应与当前可发布资产分开，避免搜索、模板或交付目录继续调用。
 
+**Google 商品图片状态**：如果 Google 的商品展示仍用旧图，查 Merchant Center 的[状态排查指南](https://support.google.com/merchants/answer/18353079?hl=en)确认是否在抓取或审核，再看[主图属性说明](https://support.google.com/merchants/answer/6324350?hl=en)确认该商品数据是否提交了正确地址。已更换的图用可公开访问的新地址；未变的图保持稳定地址。这两份文档适用于 Google Merchant Center，不用于判断其他商城何时生效。
+
 ### 促销到期恢复常规图需要哪些资源？
 
 促销素材上线前就准备恢复包，活动结束时才能按渠道撤下，而不是重新寻找无文案底图。最小资源组合如下：
