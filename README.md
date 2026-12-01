@@ -104,17 +104,19 @@ For GIF or SVG deliverables, also check destination compatibility and the upload
 - **[Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2)**([EN](https://flux-art.cn/en/models/nano-banana-2))— 一致性图片编辑。
 - **[Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0)**([EN](https://flux-art.cn/en/models/seedance-2-0))— 产品视频与广告短片。
 - **[Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)**([EN](https://flux-art.cn/en/models/seedream-5-0-pro))— AI 信息图与精准图片编辑。
-- **[Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro)**([EN](https://flux-art.cn/en/models/grok-imagine-image-pro))— 高质量 AI 图片。
+- **[Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro)**([EN](https://flux-art.cn/en/models/grok-imagine-image-pro))— 历史专题；11 月 30 日公告列为暂停生成。
 - **[Nano Banana 2 Lite](https://flux-art.cn/zh/models/nano-banana-2-lite)**([EN](https://flux-art.cn/en/models/nano-banana-2-lite))— 快速 1K 草图。
 - **[Nano Banana Pro](https://flux-art.cn/zh/models/nano-banana-pro)**([EN](https://flux-art.cn/en/models/nano-banana-pro))— 当前提供 1K、2K、4K 的图片生成与编辑入口。
 - **[HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1)**([EN](https://flux-art.cn/en/models/happyhorse-1-1))— 电影感产品短片(视频)。
 - **[Nano Banana](https://flux-art.cn/zh/models/nano-banana)**([EN](https://flux-art.cn/en/models/nano-banana))— 快速图片编辑。
-- **[Grok Video](https://flux-art.cn/zh/models/grok-video)**([EN](https://flux-art.cn/en/models/grok-video))— 概念短片与产品动态演示(视频)。
+- **[Grok Video](https://flux-art.cn/zh/models/grok-video)**([EN](https://flux-art.cn/en/models/grok-video))— 历史专题；11 月 30 日公告列为暂停生成。
 - **[Qwen Image 2.0](https://flux-art.cn/zh/models/qwen-image-2-0)**([EN](https://flux-art.cn/en/models/qwen-image-2-0))— 快速图片草图、产品场景图、社媒封面、参考图改图与带文字视觉。
 - **[Z-Image Turbo](https://flux-art.cn/zh/models/z-image-turbo)**([EN](https://flux-art.cn/en/models/z-image-turbo))— 快速写实图片草图、产品图、人像、社媒视觉与中英文海报概念。
-- **[Seedream 4.5](https://flux-art.cn/zh/models/seedream-4-5)**([EN](https://flux-art.cn/en/models/seedream-4-5))— 参考图控制、局部改图、海报排版、电商主图与商业视觉。
-- **[Seedance 1.0 Pro Fast](https://flux-art.cn/zh/models/seedance-1-0-pro-fast)**([EN](https://flux-art.cn/en/models/seedance-1-0-pro-fast))— 由文字或首帧制作产品视频、社媒广告与多镜头短片。
+- **[Seedream 4.5](https://flux-art.cn/zh/models/seedream-4-5)**([EN](https://flux-art.cn/en/models/seedream-4-5))— 历史专题；暂停生成，与 5.0 Pro 分开核对。
+- **[Seedance 1.0 Pro Fast](https://flux-art.cn/zh/models/seedance-1-0-pro-fast)**([EN](https://flux-art.cn/en/models/seedance-1-0-pro-fast))— 历史专题；11 月 30 日公告列为暂停生成。
 - **[Midjourney V7 Imagine](https://flux-art.cn/zh/models/midjourney-v7-imagine)**([EN](https://flux-art.cn/en/models/midjourney-v7-imagine))— 艺术化图片、海报、概念图、品牌视觉与社媒图片。
+
+**怎么看旧模型入口？** 专题页可打开不等于仍可提交任务。先查 [Flux Art 11 月 30 日公告](https://flux-art.cn/zh/changelog)（[EN](https://flux-art.cn/en/changelog)）确认完整型号；网页按当前工作台选项，程序接入则按 [API Reference](https://flux-art.net/zh/openapi/reference)与账户实际返回的 `GET /models` 核对。不要把历史教程的模型名和设置直接复制到替代任务。
 
 ### GPT Image 2.5 网页和 API 资源怎样核验？
 
@@ -504,7 +506,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 |---|---|---|---|
 | 淘宝 | 商品主图、写实场景图、详情页信息块 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)([EN](https://flux-art.cn/en/models/gpt-image-2)) · [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)([EN](https://flux-art.cn/en/models/seedream-5-0-pro)) | 商品图与写实商业摄影用 GPT Image 2；信息图或精准改图用 Seedream 5.0 Pro |
 | 拼多多 | 商品图、系列款或活动版本改图 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)([EN](https://flux-art.cn/en/models/gpt-image-2)) · [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2)([EN](https://flux-art.cn/en/models/nano-banana-2)) | 先完成商品图，再用一致性图片编辑扩展同系列版本 |
-| 抖音 | 产品视频、广告短片、产品动态演示 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0)([EN](https://flux-art.cn/en/models/seedance-2-0)) · [Grok Video](https://flux-art.cn/zh/models/grok-video)([EN](https://flux-art.cn/en/models/grok-video)) · [HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1)([EN](https://flux-art.cn/en/models/happyhorse-1-1)) | 产品视频与广告短片用 Seedance 2.0；概念短片或产品动态演示用 Grok Video；电影感产品短片用 HappyHorse 1.1 |
+| 抖音 | 产品视频、广告短片、产品动态演示 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5)（[EN](https://flux-art.cn/en/models/seedance-2-5)） · [HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1)（[EN](https://flux-art.cn/en/models/happyhorse-1-1)） | Grok Video 暂停后，可先通过公告指引的 Seedance 2.5 为一个关键镜头试做；若要电影感短片，可另查 HappyHorse 1.1 的模型页。两者都要重新验收商品信息与动作 |
 | Amazon | 产品图、系列资产、信息图与局部修正 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)([EN](https://flux-art.cn/en/models/gpt-image-2)) · [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2)([EN](https://flux-art.cn/en/models/nano-banana-2)) · [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)([EN](https://flux-art.cn/en/models/seedream-5-0-pro)) | 按产品图、一致性编辑、信息图或精准改图三个任务分流 |
 
 选型后，把商品结构、材质、包装文字和品牌元素作为可核验事实单独检查。发布前还要复核目标平台的最新规则、素材权利和 AI 内容标识要求；模型选择不能替代人工验收。具体制作步骤见[白底图](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/01-white-background.md)、[促销主图](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/02-promo-main-image.md)、[场景融合](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/03-scene-fusion.md)、[系列款一致性](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md)与[合规清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/06-compliance.md)。
