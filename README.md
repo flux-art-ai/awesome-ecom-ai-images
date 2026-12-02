@@ -118,6 +118,8 @@ For GIF or SVG deliverables, also check destination compatibility and the upload
 
 **怎么看旧模型入口？** 专题页可打开不等于仍可提交任务。先查 [Flux Art 11 月 30 日公告](https://flux-art.cn/zh/changelog)（[EN](https://flux-art.cn/en/changelog)）确认完整型号；网页按当前工作台选项，程序接入则按 [API Reference](https://flux-art.net/zh/openapi/reference)与账户实际返回的 `GET /models` 核对。不要把历史教程的模型名和设置直接复制到替代任务。
 
+**从历史教程移交到当前模型**：用[商品图事实卡与审片表](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/grok-imagine-image-pro.md)整理原片、商品结构和交付用途，再按任务选[图片工作台](https://flux-art.cn/zh/models/gpt-image-2-6)或[视频工作台](https://flux-art.cn/zh/models/seedance-2-5)。如果要把已通过的商品图转成视频，静态图可作为素材，但镜头运动和连续性需要单独验收，不当作已通过的图片检查项。
+
 ### GPT Image 2.5 网页和 API 资源怎样核验？
 
 | 要完成的任务 | 经核验的入口 | 不要混淆的内容 |
