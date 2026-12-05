@@ -190,6 +190,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 | 已有满意的商品图，只换场景或做系列版本 | 从 [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) 的参考图编辑开始，需要时与 GPT Image 2.5 编辑结果对照 | 未要求修改的结构、颜色、Logo 和包装字有没有改变 |
 | 还没确定 Nano Banana 的具体版本 | 先查 [Nano Banana 家族入口](https://flux-art.cn/zh/models/nano-banana)，再根据当前版本说明选生成或编辑任务 | 不把整个系列视作同一组尺寸、参考图上限或费用 |
 | 已有静态商品图，要制作短视频或编辑视频素材 | 对照 [Seedance 2.5 中文](https://flux-art.cn/zh/models/seedance-2-5)与[英文模型页](https://flux-art.cn/en/models/seedance-2-5)，再看[电商短视频工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5.md) | 要指定开场画面时查首帧选项；只需提供商品外观或场景依据时查参考素材入口。选项以工作台为准，静态图核准不能替代动作验收 |
+| 要比较按商品图或参考视频起步 | [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) · [Magi-2](https://flux-art.cn/zh/models/magi-2) · [Flux Art 12 月 4 日公告](https://flux-art.cn/zh/changelog) | 前者页面列图片参考，后者列视频参考；两者都有文本路径。选型表先写可用素材和获准用途，再比较同一个镜头结果，不照搬其他平台的规格 |
 | 目标是整套上架图或一组 SKU 图片 | 按任务进入 [商品套图](https://flux-art.cn/zh/ai-ecommerce/product-suite) 或 [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch) | 每张图片对应哪个商品、模块和完整 SKU；不要把工具名当模型名 |
 
 对比时保存同一原图、修改要求、画幅与可比的输出设置；不同模型没有相同选项时注明差异，不把两次不同任务的结果当作模型优劣证据。检查方法见 [Nano Banana 2 多图融合](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/nano-banana-2.md)和 [GPT Image 2.5 参考图编辑](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/reference-editing.md)。
