@@ -532,6 +532,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 - 模板套版: 稿定设计 · 创客贴 · Canva 可画
 - 阿里生态: 堆友 · 鹿班 · 绘蛙 · 生意管家「智图」(淘宝官方)
 - 修图/模特: 美图设计室 · WeShop 唯象
+- 通用无限画布: [Nor Canvas](https://norcanvas.com/) — 托管的 AI 无限画布，可在同一画布上生成并组合图片、文本和短视频；面向通用创作，不是电商专用套图或试穿工具。EN: Hosted infinite-canvas workbench for images, text, and short videos; general-purpose, not an e-commerce catalog workflow. 价格以官网当前为准。
 
 ## 工作流与教程 Workflows & Tutorials
 
