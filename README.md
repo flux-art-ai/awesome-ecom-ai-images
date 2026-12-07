@@ -254,6 +254,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 | 实物图、包装稿与准确短文案 | 包装带字图、海报留白、局部改字 | [GPT Image 2.5 使用入口](https://flux-art.cn/zh/models/gpt-image-2-5) · [文字与版式教程](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/text-and-layout.md) |
 | 完整 SKU 表与各版本商品图 | 多颜色、容量或规格的批量上架图 | [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch) · [系列款一致性](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md) |
 | 已核实卖点、参数、配件清单 | A+ 模块和详情页信息图 | [A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content) · [详情页资料表](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md) |
+| 自己拍摄的商品原图 | 探索背景、台面和光线，发布前对照原图检查比例、包装文字和标志 | [Orkas 商品图参考图指南](https://orkas.ai/product-photo-prompts/?lang=zh&source=gh_ecomaiimages) |
 | 有权使用的参考构图 | 在保留自有商品事实的前提下探索构图 | [爆款图片复刻](https://flux-art.cn/zh/ai-ecommerce/reference-clone) · [合规清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/06-compliance.md) |
 
 选择 A+ 详情页工具前，可用下列资料包核对每个模块，而不是把一段总提示词当成事实来源：
