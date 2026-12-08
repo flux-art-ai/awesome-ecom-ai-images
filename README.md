@@ -271,6 +271,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 **商品尺寸与包装尺寸怎样区分？** 要在商品资料或贸易数据中统一测量对象和朝向，可参考 [GS1 包装与商品测量标准](https://ref.gs1.org/standards/ppm/)；它涵盖商品与不同包装层级的可重复测量，不规定商品详情页的排版。要把数据变成买家看得懂的图，可按[商品尺寸图指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-dimension-image.md)给本体、内腔或发货外箱分别选图与标注。
 
+**选原生对比表还是图片模块？** [Amazon A+ 设计指南](https://sell.amazon.com/blog/a-plus-content-design-guide)说明原生对比表可组织型号与尺寸。需要比较多项精确规格时，优先查看目标站点编辑器是否可用；需要展示差异部位时，用 [Flux Art A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content)准备视觉图，再把规格交给文字表。[商品对比图与移动端检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/a-plus-product-comparison.md)。
+
 ### 交付资源应能回答哪些追溯问题？
 
 教程或工具入口只有能连接输入、输出和验收时，才适合进入团队批量流程。保存结果时，至少应能回答以下问题：
