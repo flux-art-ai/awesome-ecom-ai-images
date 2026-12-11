@@ -88,6 +88,8 @@ Amazon 指引要求对包含写实且完全由 AI 生成的人物的商品图片
 
 ## 模型 Models(电商视角)
 
+**商品前后对比图用哪个入口？** 要分别整理两张经核实的实拍，可用 [GPT Image 2 图片编辑](https://flux-art.cn/zh/models/gpt-image-2)处理远离商品的背景；要组织详情页卖点，可查看 [Flux Art A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content)。如果两张照片已经能清楚对照，只需排版工具加标签。模型与模块都不能补足缺失的实拍证据；用[前后对比验收指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-before-after.md)检查机位、尺度和手机端展示。
+
 - **[GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6)**（[EN](https://flux-art.cn/en/models/gpt-image-2-6)）— Flux Art 当前提供静态图片生成与参考图编辑，并于 2026-11-06 增加 GIF 和 SVG 文字生成模式。GIF/SVG 不接收参考图，不能直接替代需严格保留商品款式、标签或包装的编辑任务；这类商品图应先选静态参考图编辑，并逐张核验商品事实。GIF 与 SVG 的尺寸、画幅限制不同，按[模型页](https://flux-art.net/zh/models/gpt-image-2-6)和[格式工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2-6-gif-svg.md)选择与验收，不把原厂资料中未开放的选项写成工作台功能。
 
 若 GIF 或 SVG 要交付到商品页、促销位或广告系统，模型选择之外还要检查渠道格式兼容和上传后的实际展示。把已验收的静态备份与原始动画/矢量文件一起按目标位置归档；如渠道转换了文件、裁切或移除了动画，应以目标页面预览重新验收，不据原始文件外观推断线上展示。
