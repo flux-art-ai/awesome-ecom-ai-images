@@ -150,7 +150,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 创建任务前保存实际 `GET /models` 返回、所用 ID 与字段；`201` 或 `queued` 只表示任务已创建。网页规格和 API 可用性可能变化，具体设置以当前页面与账户目录为准。
 
-**Nano Banana 3 拆层资源怎样用？** [Google 的模型文档](https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3)把透明前景素材和可编辑的分层 SVG 分开说明。选型时先写清要移动的是商品、背景还是文字，再检查 [Flux Art 图片工作台](https://flux-art.cn/zh/ai-image)实际可用的导出形式。把多张可用图片和对方能直接改字的源稿分开验收。[商品图拆层的交付方法](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)。
+**Nano Banana 3 分辨率和拆层资料怎么看？** 要下载较大的商品静态图，看 Flux Art [中文模型页](https://flux-art.cn/zh/models/nano-banana-3)或 [English model page](https://flux-art.cn/en/models/nano-banana-3)列出的分辨率预设，并用[裁切检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-8k-product-images.md)判断是否需要 8K。要区分透明前景和可编辑 SVG，读 [Google 的模型文档](https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3)；原厂说明不能证明 Flux Art 网页提供相同导出选项。以实际文件能否移动一层或改一个字为[交付验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)。
 
 ### Nano Banana 2.1 的图片入口能接收 PDF 或视频吗？
 
