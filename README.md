@@ -184,6 +184,10 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 [MDN：不同屏幕用不同裁切的示例](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images#art_direction)补的是另一个问题：电脑和手机应该使用不同构图时，可让开发者按条件给 `<picture>` 提供不同图片；只是同一构图换分辨率，则是另一种资源选择。用两个明确的版位文件测试，不把浏览器的选图规则误看成模型导出规格。
 
+### 手机实拍的方向显示不一致，查哪份文档？
+
+[Pillow 图像方向处理](https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.exif_transpose)用于在处理文件时把 EXIF 方向应用到像素。[MDN 的 image-orientation 说明](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/image-orientation)解释浏览器 CSS 如何处理图片显示方向。两者分别处理文件与显示，不代表某个出图工作台的实现。要处理上传预览变横，先对照[参考图方向检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-orientation.md)明确问题发生在哪一步。
+
 ### 手机详情页小字模糊，怎样找到浏览器选中的图片？
 
 [MDN：currentSrc 与响应式图片示例](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/currentSrc)适合在上传文件清楚、网页却模糊时交给开发者排查。对使用 `srcset` 的图片，`currentSrc` 显示浏览器选中的候选地址；它不证明请求成功，也不自动说明模糊原因。记录页面与手机视口，核对该候选是否成功加载，再与上传文件和页面展示大小对照。若上传文件本身已经模糊，应先找母版重新导出。
