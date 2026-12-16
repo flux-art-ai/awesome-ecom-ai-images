@@ -452,6 +452,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 已确认的拍摄透视问题可评估[产品精修](https://flux-art.cn/zh/ai-ecommerce/product-retouch)；多角度与规格图可通过[商品套图](https://flux-art.cn/zh/ai-ecommerce/product-suite)组织。若多个角度都与尺寸资料冲突，应回到真实素材，而不是继续拉伸图片。完整停止线见[商品图透视与比例排错](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/07-troubleshooting.md)。
 
+**主图露不全接口时，把实拍特写用在附图。** [Google Merchant Center 主图](https://support.google.com/merchants/answer/6324350?hl=en)与[附图说明](https://support.google.com/merchants/answer/6324370?hl=en)说明两个字段怎样使用。用商品原片核对画面，用该款说明书核对接口名称与功能；渠道文档不能证明商品配置。[接口图验收示例](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-port-count.md)
+
 ### 判断高光问题还是材质错误需要哪些资源？
 
 亮面商品的反射会随光线、机位与环境变化。资源包应帮助团队判断是重拍、做一次有界光影修正，还是回到真实素材重建材质，而不是收集更多生成结果。
