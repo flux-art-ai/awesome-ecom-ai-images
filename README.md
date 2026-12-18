@@ -470,6 +470,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 ### 商品参考图缺口需要哪些资源？
 
+**包装状态怎样登记：** [GS1 商品图规范](https://ref.gs1.org/standards/product-image-specification/)第 3.7 节区分有包装与无包装的展示状态。整理素材包时另记是否开封和包装版次；分类规范不能证明某张图里的封签完整，仍需同款实拍。[包装与开箱素材核对](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-package-seal-editing.md)
+
 **透明瓶液面核对：** [NIST 液面读数说明](https://www.nist.gov/system/files/documents/2019/05/14/gmp-3-reading-meniscus-20190507.pdf)可帮助理解为什么视线高低、光线和视差会影响观察。拍摄核对用同款、直立静置的实物；净含量仍查批准的商品资料，不拿照片推算。[透明瓶换背景验收示例](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-fill-level.md)
 
 [GS1 商品图规范](https://ref.gs1.org/standards/product-image-specification/)提供素材文件的视角、方向和包装状态分类，适合整理同一商品的正面、背面和侧面实拍。团队可借鉴这个分类记录素材，不必把 GS1 的命名格式当作所有店铺规则；实售件数和配件另查对应 SKU 的装箱清单。需要把这些照片放在一起时，按[手机缩略图件数检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md#商品多角度拼图怎样避免看成多件套)验收。
