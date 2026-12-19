@@ -265,6 +265,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 |---|---|---|
 | 实物图、包装稿与准确短文案 | 包装带字图、海报留白、局部改字 | [GPT Image 2.5 使用入口](https://flux-art.cn/zh/models/gpt-image-2-5) · [文字与版式教程](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/text-and-layout.md) |
 | 完整 SKU 表与各版本商品图 | 多颜色、容量或规格的批量上架图 | [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch) · [系列款一致性](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md) |
+| 变体落地页与对应成品 | 检查点击后实际选中的 SKU；下载图正确不能代替页面检查 | [Google Merchant Center 商品数据建议](https://support.google.com/merchants/answer/7380908?hl=en-EN) · [同色容量变体验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/sku-batch-same-color-capacity.md) |
 | 已核实卖点、参数、配件清单 | A+ 模块和详情页信息图 | [A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content) · [详情页资料表](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md) |
 | 有权使用的参考构图 | 在保留自有商品事实的前提下探索构图 | [爆款图片复刻](https://flux-art.cn/zh/ai-ecommerce/reference-clone) · [合规清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/06-compliance.md) |
 
