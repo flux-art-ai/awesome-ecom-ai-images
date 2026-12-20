@@ -471,6 +471,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 ### 商品参考图缺口需要哪些资源？
 
+**判断特写是可裁切还是需要补拍：** 用 [Adobe 像素尺寸与重采样说明](https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html)区分裁切留存的像素与放大时估算的像素。输出宽高变大不等于原片新增细节；验收要看裁切区域在详情页是否仍可辨识。[商品细节图的选择与验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-detail-closeup.md)
+
 **包装状态怎样登记：** [GS1 商品图规范](https://ref.gs1.org/standards/product-image-specification/)第 3.7 节区分有包装与无包装的展示状态。整理素材包时另记是否开封和包装版次；分类规范不能证明某张图里的封签完整，仍需同款实拍。[包装与开箱素材核对](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-package-seal-editing.md)
 
 **透明瓶液面核对：** [NIST 液面读数说明](https://www.nist.gov/system/files/documents/2019/05/14/gmp-3-reading-meniscus-20190507.pdf)可帮助理解为什么视线高低、光线和视差会影响观察。拍摄核对用同款、直立静置的实物；净含量仍查批准的商品资料，不拿照片推算。[透明瓶换背景验收示例](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-fill-level.md)
