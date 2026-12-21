@@ -162,6 +162,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 ### 商品参考图有色差时怎样比较候选模型？
 
+如果白天与夜晚的布景需要不同色温，先留一张中性实拍看商品本色。[Adobe Lightroom 白平衡说明](https://helpx.adobe.com/lightroom/mobile/adjust-light-and-color/adjust-colors.html)可以用来了解源照片的偏色调整；不能用校色把已经改成另一 SKU 的生成结果当作合格品。[日夜场景与商品颜色的分工](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-day-night-scenes.md)
+
 先用同一张经实物核对的 SKU 照片、同一修改目标，对各候选各做一张样图；不要让某个候选额外使用暖光细节图。分开记录「主体颜色是否贴合实物」和「背景是否符合要求」，避免把更好看的背景算成更准的颜色。只有样图缺少必要细节时，再测试增加参考图。[Nano Banana 2.1 参考图准备实例](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-color-conflict.md)。
 
 ### Qwen Image 2.0 资源怎样避免用错模型 ID？
