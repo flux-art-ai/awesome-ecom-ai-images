@@ -108,6 +108,7 @@ For GIF or SVG deliverables, also check destination compatibility and the upload
 - **[Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2)**([EN](https://flux-art.cn/en/models/nano-banana-2))— 一致性图片编辑。
 - **[Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0)**([EN](https://flux-art.cn/en/models/seedance-2-0))— 产品视频与广告短片。
 - **[Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)**([EN](https://flux-art.cn/en/models/seedream-5-0-pro))— AI 信息图与精准图片编辑。
+- **[Seedream 5.5](https://flux-art.cn/zh/models/seedream-5-5)**（[EN](https://flux-art.cn/en/models/seedream-5-5)）— 已有商品照时用图片编辑。只需常见布景时优先试文字；需要参考特定布景时，按 [Adobe 商品摄影道具指南](https://www.adobe.com/creativecloud/photography/discover/product-photography-props.html)先辨认道具的作用，再用[布景参考图取舍清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedream-5-5-product-background.md)检查道具是否盖住主体或被误解为随附件。
 - **[Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro)**([EN](https://flux-art.cn/en/models/grok-imagine-image-pro))— 历史专题；11 月 30 日公告列为暂停生成。
 - **[Nano Banana 2 Lite](https://flux-art.cn/zh/models/nano-banana-2-lite)**([EN](https://flux-art.cn/en/models/nano-banana-2-lite))— 快速 1K 草图。
 - **[Nano Banana Pro](https://flux-art.cn/zh/models/nano-banana-pro)**([EN](https://flux-art.cn/en/models/nano-banana-pro))— 当前提供 1K、2K、4K 的图片生成与编辑入口。
