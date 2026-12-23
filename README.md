@@ -576,6 +576,7 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 ## API 与自动化 API & Automation
 
 - Flux Art OpenAPI — 异步任务式;基址 `https://open-api.flux-art.net/openapi/v1`;Bearer 鉴权;提交任务需使用 `Idempotency-Key`,成功创建返回 `201` 与 `Location`。示例: [api/](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/api/README.md)
+- MartLLM MCP — 远程 Streamable HTTP,基址 `https://api.martllm.com/mcp`;产品页读成 JSON(名称、价格、最多 12 张图)后出产品图和广告视频,每次调用先报价并有上限。文档: [docs/mcp](https://martllm.com/docs/mcp)
 
 ## 合规 Compliance(中国)
 
