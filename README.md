@@ -31,6 +31,7 @@
 | 商品光影、质感与瑕疵处理 | [产品精修](https://flux-art.cn/zh/ai-ecommerce/product-retouch) | 检查修改是否歪曲真实材质与成色 |
 | 商品颜色版本 | [产品换色](https://flux-art.cn/zh/ai-ecommerce/product-recolor) | 按真实在售配色核对，不生成虚构 SKU |
 | 商品的新场景 | [一键换背景](https://flux-art.cn/zh/ai-ecommerce/product-background) | 核对边缘、透视、光线与接触面 |
+| 商品完整，但横幅没有文案位 | [智能扩图](https://flux-art.cn/zh/ai-tools/outpaint) · [Image Expander](https://flux-art.cn/en/ai-tools/outpaint) | 工具 FAQ 说明扩展画面可能改变原图细节，2K 也不代表固定宽高。查实际导出像素，逐项对照标签和接缝；[横幅工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-banner-outpaint.md)列出宜直接排版的情形 |
 | 服装系列展示内容 | [服装组图](https://flux-art.cn/zh/ai-ecommerce/clothing-suite) | 用服装正背面和细节资料检查整组一致性 |
 | 服装上身视觉 | [模特穿戴](https://flux-art.cn/zh/ai-ecommerce/model-wearing) | 检查版型、图案、袖口及遮挡 |
 | 首饰、包袋等配饰佩戴视觉 | [AI 万戴](https://flux-art.cn/zh/ai-ecommerce/accessory-try-on) | 检查尺寸关系、接触点与配饰结构 |
