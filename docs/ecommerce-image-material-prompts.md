@@ -129,6 +129,10 @@ Using [reference product image], create the [target SKU/color] version. Change o
 
 先用一个有代表性的商品检查提示词是否表达清楚，再扩展到其他 SKU。提示词只表达意图，不能代替实物核验、平台规则检查或人工验收。可参照[电商商品图工作流模板](ecommerce-image-production-workflow-template.md)安排资料、代表性 SKU 和验收记录，也可查看[电商模型与平台对照表](ecommerce-ai-model-and-platform-comparison.md)选择入口。
 
+### 同色压印看不清时，先补证据还是改提示词？
+
+先留原片，再用侧光近照核对边缘和纹理。如果只有矢量品牌稿，没有拍清实物，稿件只用于校对图形；不要用近似压印替代实物图。如果已有同 SKU 近照，可把「同色」和「凹压或凸起」写进验收表，分别对照，不把亮暗等同于深浅。更细的选型见 [GPT Image 2 商品压印 Logo 指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-embossed-logo.md)。
+
 ## FAQ
 
 **Q: 为什么写了材质，生成结果仍然不准确？**
