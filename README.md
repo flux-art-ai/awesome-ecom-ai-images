@@ -21,6 +21,7 @@
 |---|---|---|
 | 同一商品的多种上架图片 | [商品套图](https://flux-art.cn/zh/ai-ecommerce/product-suite) | 准备真实商品资料，逐模块验收 |
 | 详情页的信息模块 | [A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content) | 参数与卖点来自实际资料，不让模型猜测 |
+| 详情页展示装配关系或盒内零件 | [A+ 详情页中文](https://flux-art.cn/zh/ai-ecommerce/a-plus-content) · [English](https://flux-art.cn/en/ai-ecommerce/a-plus-content) | 按同款装配图选分解图，按装箱清单选配件平铺图；[A+ 分解图验收指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/a-plus-product-exploded-view.md)帮助查编号、引线与选购件 |
 | 不同完整 SKU 的图像 | [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch) | 一条完整标签对应一张图；整理清单后可按逗号、分号或换行粘贴，提交前核对实拍、标签数与目标图数 |
 | 已完成图片统一添加品牌标记 | [批量加水印](https://flux-art.cn/zh/ai-tools/batch-watermark) | 文字或 Logo 可选单点/平铺布局；先核对代表图遮挡与可读性。可见水印不是 AI 来源元数据，也不替代渠道披露要求 |
 | 从图片中提取主体并导出透明 PNG | [智能抠图](https://flux-art.cn/zh/ai-tools/remove-background) · [Background Remover](https://flux-art.cn/en/ai-tools/remove-background) | 工具页支持描述要保留的主体，并提醒细节与构图可能变化；对照原图检查透明边缘、标签、配件和透明部件 |
