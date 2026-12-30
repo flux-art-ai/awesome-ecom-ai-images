@@ -171,6 +171,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 先用同一张经实物核对的 SKU 照片、同一修改目标，对各候选各做一张样图；不要让某个候选额外使用暖光细节图。分开记录「主体颜色是否贴合实物」和「背景是否符合要求」，避免把更好看的背景算成更准的颜色。只有样图缺少必要细节时，再测试增加参考图。[Nano Banana 2.1 参考图准备实例](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-color-conflict.md)。
 
+**核对包袋内衬与内袋的资料。** [Nano Banana 2.1](https://flux-art.cn/zh/models/nano-banana-2-1)（[EN](https://flux-art.cn/en/models/nano-banana-2-1)）可供已有照片的编辑尝试。选中性光内外同框照核颜色，选自然展开的全貌核内袋位置，选局部近照核拉链或敞口。三类资料不相互替代；需要证明放得下某尺寸物品，另核内腔规格或实物试放。[内衬图参考取舍](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-bag-lining.md)
+
 ### Qwen Image 2.0 资源怎样避免用错模型 ID？
 
 网页路径、工作台选中值和 OpenAPI `model` 需分开保存。[Qwen Image 2.0 中文页](https://flux-art.cn/zh/models/qwen-image-2-0)与 [English page](https://flux-art.cn/en/models/qwen-image-2-0)的 URL 使用 `qwen-image-2-0`，页面 CTA 与当前 [API Reference](https://flux-art.net/zh/openapi/reference)则使用 `qwen-image-2.0`。
