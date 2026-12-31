@@ -502,6 +502,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 **主图与附图的渠道依据**：向 Google Merchant Center 提交商家自组套装时，参考其[主图属性文档](https://support.google.com/merchants/answer/6324350?hl=en)和[附图属性的相机套装示例](https://support.google.com/merchants/answer/6324370?hl=en)。示例的主图展示整个套装，附图可单独展示相机机身。用这对资源核对渠道上的图像角色；商品实际随附什么，仍以该 SKU 的装箱清单为准。
 
+**透明包装窗的保留蒙版：** [Adobe Photoshop 图层蒙版说明](https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/add-layer-masks.html)解释了如何通过蒙版显示或隐藏图层区域。当零售盒窗口后是商品或内托，可把整块盒身与开窗区域保留在原片层，只替换下方布景层。若背景确实透过开口可见，就不能直接套用同一个保留范围，先用侧视实拍确认。[包装开窗图分流及验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-windowed-packaging.md)
+
 ### 区分服装自然形变与版型错误需要哪些资源？
 
 平铺、人台和模特上身图不能只靠外轮廓是否一致来验收。资源包应同时保留稳定服装地标、当前穿法与姿势、以及实际修改记录，才能区分受力褶皱和真实商品错误。
