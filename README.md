@@ -518,6 +518,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 [服装组图](https://flux-art.cn/zh/ai-ecommerce/clothing-suite)可组织平铺、人台和服装展示基线，[模特穿戴](https://flux-art.cn/zh/ai-ecommerce/model-wearing)用于上身候选，[模特一键换姿势](https://flux-art.cn/zh/ai-ecommerce/model-pose-change)用于已有模特图的姿势变化。限定参考图编辑可比较 [GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5) 的 Flare 与 Sunburst，但最终版型、面料、尺码和穿着效果仍须由真实商品资料支持。完整判断表见[AI 模特图与服装形变验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/09-model-photo.md)。
 
+**细条纹与摩尔纹的取证资源：** [Adobe 的混叠与抗混叠指南](https://www.adobe.com/creativecloud/photography/discover/anti-aliasing.html)用细条纹衣物解释为何相机会记录实物上没有的波纹，也介绍通过改变距离或角度复拍。把补拍近照与未经处理的原片一起留存；若印花与缝线只在编辑稿中变形，摄影资料可以作对照，但去摩尔纹不是修正图案的替代方案。[从拍摄到页面缩图的排查表](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-photo-moire.md)
+
 ### AI 试鞋需要哪些事实资源？
 
 鞋履上脚图的资源包必须同时说明商品结构和展示条件。只有一张好看的侧面图，无法验证另一侧、后跟、鞋底或左右方向，也不能支持尺码和舒适性结论。
