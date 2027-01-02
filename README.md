@@ -479,6 +479,8 @@ API Key 只放在服务端环境或密钥管理系统。保存模型 ID、请求
 
 只有一个已证实高光异常时，可从[产品精修](https://flux-art.cn/zh/ai-ecommerce/product-retouch)评估有限修正；限定参考图编辑可比较 [GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5)的 Flare 与 Sunburst。若多个角度都出现塑料感、浑浊玻璃或不可信反射，应回到真实素材，并按交付目标评估 [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)，而不是反复抹除高光。完整分流见[亮面商品高光与材质排错](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/07-troubleshooting.md)。
 
+**主图与镜面场景图的拍摄资源：** [Adobe 商品摄影指南](https://www.adobe.com/creativecloud/photography/type/product-photography.html)区分单品照与生活方式照片，并说明如何使用柔光让标签和细节可读。做镜面布景之前，可先拍一张标签清楚、没有第二个轮廓的单品照，作为主图替换件及材质对照；再决定是否把亮面布景留给场景图。[镜面倒影和商品件数核对](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-reflection-editing.md)
+
 ### 商品参考图缺口需要哪些资源？
 
 **判断特写是可裁切还是需要补拍：** 用 [Adobe 像素尺寸与重采样说明](https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html)区分裁切留存的像素与放大时估算的像素。输出宽高变大不等于原片新增细节；验收要看裁切区域在详情页是否仍可辨识。[商品细节图的选择与验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-detail-closeup.md)
